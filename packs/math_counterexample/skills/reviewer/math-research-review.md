@@ -83,6 +83,16 @@ because it never said which document it was reached from, so it silently carries
 over to a reading nobody reviewed. That is the one approval that must not be
 inherited, so cite what you read.
 
+## Attribution in outgoing text
+
+Use the [fixed comparison prompt](../../provenance/REVIEWER.md) for each
+free-form audit note. Read the outgoing text alongside its ledger entry and
+the actual source passage. Report the comparison in the handoff. If evidence
+is missing, request it before deciding. For a guarded release, use the frozen
+draft and `guard.py check --review` to check what the registered fields say
+against the source and formal text. A favorable reading cannot waive a
+mechanical defect or replace the [decision on the claim hash](../../provenance/CLAIMS.md).
+
 ## The sources the proof leans on
 
 `python -m argus_skill.verticals.math.citation_check status` lists every result

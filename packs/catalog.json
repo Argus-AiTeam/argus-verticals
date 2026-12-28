@@ -658,8 +658,8 @@
     },
     {
       "name": "math_counterexample",
-      "version": "0.1.2",
-      "description": "exact counterexample, refutation, scope-correction, and proof-graph campaigns with claim-ledger, Lean 4, and Jacobian verification",
+      "version": "0.2.3",
+      "description": "For a fixed mathematical goal, verify and deliver the exact proof or counterexample, including in Lean 4. New or publishable claims need independent novelty review.",
       "description_zh": "带命题账本、证明图、Lean 4 与 Jacobian 精确算术核验的数学反例、反驳与范围勘误研究垂直领域",
       "requires": [],
       "needs": [
@@ -672,7 +672,7 @@
         },
         {
           "path": "SKILL.md",
-          "size": 1985
+          "size": 8262
         },
         {
           "path": "proof_graph.py",
@@ -681,6 +681,46 @@
         {
           "path": "proof_graph_check.py",
           "size": 2506
+        },
+        {
+          "path": "provenance/CLAIMS.md",
+          "size": 3650
+        },
+        {
+          "path": "provenance/README.md",
+          "size": 9563
+        },
+        {
+          "path": "provenance/REVIEWER.md",
+          "size": 1971
+        },
+        {
+          "path": "provenance/decisions.py",
+          "size": 4223
+        },
+        {
+          "path": "provenance/guard.py",
+          "size": 15212
+        },
+        {
+          "path": "provenance/item.py",
+          "size": 6527
+        },
+        {
+          "path": "provenance/ledger.py",
+          "size": 15971
+        },
+        {
+          "path": "provenance/rules.py",
+          "size": 3717
+        },
+        {
+          "path": "provenance/test_guard.py",
+          "size": 23523
+        },
+        {
+          "path": "provenance/test_item.py",
+          "size": 8496
         },
         {
           "path": "skills/engineer/math-research-execution.md",
@@ -696,7 +736,7 @@
         },
         {
           "path": "skills/reviewer/math-research-review.md",
-          "size": 7435
+          "size": 8011
         },
         {
           "path": "special_prompts/10-house-rules.md",
@@ -713,6 +753,10 @@
         {
           "path": "special_prompts/40-campaign-local-validation.md",
           "size": 1579
+        },
+        {
+          "path": "verify.py",
+          "size": 6844
         }
       ]
     },
